@@ -1,4 +1,4 @@
-# sing-box 中文安全增强版 v1.20-cn.1
+# sing-box 中文版 v1.20-cn.1
 
 本地维护的第三方分支，修改于 2026-12-30。基于 [233boy/sing-box v1.20](https://github.com/233boy/sing-box/tree/6082f1bf70ed4550a5fbd5c9fe147ba5228189d5)，保留原版 GPLv3 授权和 LICENSE。非 SagerNet 官方发行版。源码就是包内的 Shell 脚本，未捆绑核心、个人配置或密钥。
 
